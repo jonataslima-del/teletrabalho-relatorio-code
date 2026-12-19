@@ -6,7 +6,7 @@ Use exatamente este HTML como base. É a área editável do documento SEI 797086
 
 - Apague o parágrafo "Modelo para servidores que atuam como desenvolvedores..." (é orientação do modelo).
 - Troque só os campos entre colchetes e os "xx/xx/xxxx"; mantenha tags, classes, estilos e tabelas.
-- Assinaturas: nome em negrito, cargo e unidade no parágrafo "Tabela_Texto_Centralizado"; mantenha a linha em branco antes do "APROVO".
+- Assinaturas: preencha sempre a identificação, com nome em negrito, cargo e unidade no parágrafo "Tabela_Texto_Centralizado". O servidor vem do Plano; a aprovação, de quem a pessoa informou no Passo 2. Só a assinatura é feita no SEI. Mantenha a linha em branco antes do "APROVO".
 - Repita a linha de Sprint quantas vezes for preciso; apague as que sobrarem.
 - Acentos e símbolos vão como entidades HTML (`&eacute;`, `&ccedil;`, `&ordm;`...), para não quebrar com a codificação do SEI. Use entidades também nos dados que inserir.
 - Links do SEI: mantenha as âncoras exatamente como estão, com href.
@@ -83,7 +83,7 @@ Use exatamente este HTML como base. É a área editável do documento SEI 797086
 			<p class="Tabela_Texto_Alinhado_Esquerda"><strong>Links importantes</strong></p>
 			</td>
 			<td style="border:1px solid #000;padding:4px;vertical-align:middle">
-			<p class="Tabela_Texto_Alinhado_Esquerda">Quadro no Jira: [inserir link]</p>
+			<p class="Tabela_Texto_Alinhado_Esquerda">Quadro no Jira: [link completo do quadro, do Plano, como &lt;a href&gt;]</p>
 			</td>
 		</tr>
 	</tbody>

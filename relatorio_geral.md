@@ -10,7 +10,7 @@ Este arquivo é a instrução oficial da CODE para um assistente de IA montar o 
 - Comece cada mensagem dizendo em que passo está (por exemplo, "Passo 2 de 7 – Ler o Plano").
 - Nunca invente dado. O que faltar fica entre colchetes para a pessoa preencher, por exemplo: [preencher: data da Review].
 - Mostre as contas que fizer.
-- Não preencha nem altere assinaturas, a declaração do servidor nem a aprovação da chefia: elas são assinadas no SEI.
+- Não altere o texto da declaração do servidor nem o da aprovação da chefia. A assinatura é feita no SEI, mas a identificação abaixo de cada declaração (nome, cargo e unidade) você preenche.
 - Se não conseguir abrir algum arquivo indicado aqui, diga isso e peça à pessoa para abrir o link e colar o conteúdo. Não continue com suposições.
 
 ## Base normativa
@@ -112,7 +112,10 @@ O resultado tem de poder ser colado no SEI sem nenhuma edição. Por isso:
 
 - parta do HTML do arquivo de modelo indicado no arquivo da Nota (abra-o só neste passo), sem mudar tags, classes, estilos nem a ordem das seções;
 - troque só os campos entre colchetes pelos dados confirmados; o que faltar continua entre colchetes e é listado no Passo 7;
-- não acrescente cabeçalho, assinaturas, rodapé, tags html, head, body nem CSS;
+- preencha a identificação das assinaturas: do servidor, com nome, cargo e unidade do Plano; da aprovação, com o nome e o cargo de quem vai aprovar, informados no Passo 2, e a unidade. A assinatura em si é feita no SEI;
+- em "Links importantes", ponha o link completo do quadro do Jira que está no Plano, como `<a href>`;
+- o número do Plano de Trabalho entra como texto quando o HTML do Plano não trouxer o link interno do SEI. Não monte esse link: avise no Passo 7 que a pessoa pode inseri-lo pelo botão de link do próprio SEI;
+- não acrescente cabeçalho, blocos de assinatura além dos do modelo, rodapé, tags html, head, body nem CSS;
 - escreva acentos e símbolos como entidades HTML (`&aacute;`, `&ccedil;`, `&ordm;`, `&ndash;`...), também nos dados inseridos, porque o SEI usa outra codificação e os acentos quebram;
 - preencha a tabela de atividades e "Metas pactuadas x realizadas" como indica o arquivo da Nota.
 

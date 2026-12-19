@@ -17,7 +17,7 @@ Complemento do arquivo geral (https://raw.githubusercontent.com/jonataslima-del/
 
 Faça poucas consultas, sempre com a lista de campos explícita (nunca a visão completa, que traz todos os campos e gasta muito):
 
-1. Sprints do mês: busque os itens do tipo "Sprint" do projeto do quadro (na CODE, projeto TIMESCODE), do time do Plano, com "Conclusão em" dentro do mês de referência. A data de "Conclusão em" é a data da Review. Exemplo de JQL: `project = TIMESCODE AND issuetype = Sprint AND summary ~ "Vingadores" AND "Conclusão em" >= "2026-12-01" AND "Conclusão em" <= "2026-12-31"`. Campos: summary, "Conclusão em", Sprint (para pegar o id da Sprint). Não liste todas as Sprints do quadro.
+1. Sprints do mês: busque os itens do tipo "Sprint" do projeto do quadro (na CODE, projeto TIMESCODE), do time do Plano, com "Conclusão em" entre o 1º dia do mês anterior e o último dia do mês seguinte; as do mês de referência entram no Relatório e a anterior e a seguinte vão para a justificativa. A data de "Conclusão em" é a data da Review. Exemplo de JQL: `project = TIMESCODE AND issuetype = Sprint AND summary ~ "Vingadores" AND "Conclusão em" >= "2026-11-01" AND "Conclusão em" <= "2027-01-31"` (para o Relatório de dezembro/2026). Campos: summary, "Conclusão em", Sprint (para pegar o id da Sprint). Não liste todas as Sprints do quadro.
 2. Itens do servidor: uma única busca `sprint in (<ids>) AND issuetype not in (Sprint, Subtarefa) AND statusCategory = Done AND ("Responsavel" = "<nome>" OR "Responsável pelo teste" = "<nome>")`, com os campos: summary, status, "Pontos da história", "Pontos de codificação", "Pontos de teste", "Responsavel", "Responsável pelo teste", "Relatório de teste", "Confirme o DoD". Se a busca pelo nome nos campos falhar, busque só por `sprint in (<ids>)` com esses mesmos campos e filtre pelo nome.
 3. Pontos de codificação vão para quem está em "Responsavel"; pontos de teste, para quem está em "Responsável pelo teste".
 4. Afastamento: conte só na Sprint em que os dias caem. Dias depois da Review da última Sprint do mês entram na Sprint seguinte e, portanto, no relatório do mês em que ela terminar.
@@ -27,8 +27,8 @@ Faça poucas consultas, sempre com a lista de campos explícita (nunca a visão 
 Passe estas duas consultas para a pessoa rodar no Jira (Filtros > Busca avançada), trocando o time, o servidor e as datas:
 
 1. Sprints do mês (o campo "Conclusão em" é a data da Review):
-   `project = TIMESCODE AND issuetype = Sprint AND summary ~ "<time>" AND "Conclusão em" >= "<aaaa-mm-01>" AND "Conclusão em" <= "<aaaa-mm-último dia>" ORDER BY "Conclusão em"`
-   Peça: nome da Sprint, chave do item Sprint e "Conclusão em". Peça também a Sprint anterior e a seguinte, para a justificativa em "Informações adicionais".
+   `project = TIMESCODE AND issuetype = Sprint AND summary ~ "<time>" AND "Conclusão em" >= "<1º dia do mês anterior>" AND "Conclusão em" <= "<último dia do mês seguinte>" ORDER BY "Conclusão em"`
+   A faixa vai do mês anterior ao seguinte de propósito: as Sprints com "Conclusão em" dentro do mês de referência entram no Relatório; a última antes e a primeira depois servem para a justificativa em "Informações adicionais". Peça: nome da Sprint, chave do item Sprint e "Conclusão em".
 2. Itens do servidor nessas Sprints:
    `sprint in ("<Sprint 1>", "<Sprint 2>") AND issuetype not in (Sprint, Subtarefa) AND statusCategory = Done AND ("Responsavel" = "<nome>" OR "Responsável pelo teste" = "<nome>") ORDER BY key`
    Peça as colunas: chave; resumo; Sprint; Pontos da história; Pontos de codificação; Pontos de teste; Responsavel; Responsável pelo teste; Relatório de teste.

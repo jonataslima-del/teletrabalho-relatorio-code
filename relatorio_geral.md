@@ -40,7 +40,7 @@ Extraia e mostre numa tabela curta, para a pessoa confirmar:
 - número SEI do Plano e regime (home office, teletrabalho ou híbrido);
 - período do Plano e datas de entrega dos relatórios;
 - Nota Técnica citada no item 4;
-- link do quadro no Jira (linha "Ferramentas"), se houver;
+- link do quadro no Jira (linha "Ferramentas"), copiado completo, com o caminho e o número do quadro (por exemplo, .../projects/TIMESCODE/boards/80); se o Plano trouxer só o nome do time, peça o link;
 - meta do mês de referência no item 5 (texto e pontos previstos).
 
 Pergunte quem vai aprovar o Relatório: o gerente da unidade ou o coordenador. Peça nome e cargo de quem for assinar, para o bloco de aprovação. Em geral é o gerente.

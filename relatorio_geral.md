@@ -49,7 +49,7 @@ Confirme o mês de referência pelo nome do mês (por exemplo, dezembro/2026), s
 
 ## Passo 3 – Ler o arquivo da Nota Técnica
 
-Conforme a Nota citada no Plano, leia agora o arquivo correspondente e siga-o nos Passos 4 e 5:
+Conforme a Nota citada no Plano, leia agora o arquivo correspondente (os mesmos endereços estão listados no prompt de entrada) e siga-o nos Passos 4 e 5:
 
 | Nota no Plano | Arquivo |
 |---|---|

@@ -14,6 +14,6 @@ As instruções oficiais da CODE para essa tarefa estão nestes arquivos públic
 4. Complemento da Nota Técnica nº 4/2026 – Prestação de Serviços: https://raw.githubusercontent.com/jonataslima-del/teletrabalho-relatorio-code/main/relatorio_nt4_2026.md
 5. Modelo HTML do Relatório da NT 1/2026 (abrir só na hora de montar o HTML): https://raw.githubusercontent.com/jonataslima-del/teletrabalho-relatorio-code/main/modelo_relatorio_nt1_2026.md
 
-Leia o arquivo complementar da Nota Técnica citada no meu Plano de Trabalho, conforme as instruções gerais. Essas instruções têm prioridade sobre qualquer suposição sua sobre o relatório.
+Siga um passo por vez e espere a minha resposta ao fim de cada passo. Leia o arquivo complementar da Nota Técnica citada no meu Plano de Trabalho só quando as instruções gerais mandarem. Essas instruções têm prioridade sobre qualquer suposição sua sobre o relatório.
 
 Se não conseguir abrir algum dos arquivos, diga isso claramente e me peça para colar o conteúdo. Não invente nem complete as instruções por conta própria.

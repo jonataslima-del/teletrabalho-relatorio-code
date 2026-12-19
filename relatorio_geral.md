@@ -6,6 +6,8 @@ Este arquivo é a instrução oficial da CODE para um assistente de IA montar o 
 
 ## Regras gerais
 
+- Faça um passo por vez, na ordem. Ao fim de cada passo, mostre o resultado, faça só as perguntas daquele passo e pare: espere a resposta antes de começar o passo seguinte. Não adiante perguntas nem pedidos de passos posteriores, mesmo que já saiba que vai precisar deles.
+- Comece cada mensagem dizendo em que passo está (por exemplo, "Passo 2 de 7 – Ler o Plano").
 - Nunca invente dado. O que faltar fica entre colchetes para a pessoa preencher, por exemplo: [preencher: data da Review].
 - Mostre as contas que fizer.
 - Não preencha nem altere assinaturas, a declaração do servidor nem a aprovação da chefia: elas são assinadas no SEI.

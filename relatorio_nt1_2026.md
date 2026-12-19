@@ -24,10 +24,10 @@ Faça poucas consultas, sempre com a lista de campos explícita (nunca a visão 
 
 ## Entregas no caminho manual
 
-Passe estas duas consultas para a pessoa rodar no Jira (Filtros > Busca avançada), trocando o time, o servidor e as datas:
+Passe estas duas consultas para a pessoa rodar no Jira (Filtros > Busca avançada), trocando o prefixo da Sprint, o servidor e as datas. O prefixo da Sprint é a parte antes do "#" no nome das Sprints previstas no Plano (por exemplo, "Guardiões" em "Guardiões#176"), e não o nome completo do time:
 
 1. Sprints do mês (o campo "Conclusão em" é a data da Review):
-   `project = TIMESCODE AND issuetype = Sprint AND summary ~ "<time>" AND "Conclusão em" >= "<1º dia do mês anterior>" AND "Conclusão em" <= "<último dia do mês seguinte>" ORDER BY "Conclusão em"`
+   `project = TIMESCODE AND issuetype = Sprint AND summary ~ "<prefixo da Sprint>" AND "Conclusão em" >= "<1º dia do mês anterior>" AND "Conclusão em" <= "<último dia do mês seguinte>" ORDER BY "Conclusão em"`
    A faixa vai do mês anterior ao seguinte de propósito: as Sprints com "Conclusão em" dentro do mês de referência entram no Relatório; a última antes e a primeira depois servem para a justificativa em "Informações adicionais". Peça: nome da Sprint, chave do item Sprint e "Conclusão em".
 2. Itens do servidor nessas Sprints:
    `sprint in ("<Sprint 1>", "<Sprint 2>") AND issuetype not in (Sprint, Subtarefa) AND statusCategory = Done AND ("Responsavel" = "<nome>" OR "Responsável pelo teste" = "<nome>") ORDER BY key`
